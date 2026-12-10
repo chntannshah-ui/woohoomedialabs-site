@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:34:00.362613+00:00",
+ "updated": "2026-12-10T03:12:27.343591+00:00",
  "playlists": [
   {
    "id": "PLaZUfbxrw8y8",
@@ -352,7 +352,7 @@
    "tagline": "Hero films, demo reels, launch cinema — for products people actually buy.",
    "vertical": false,
    "url": "https://www.youtube.com/playlist?list=PLAcjSzaUUVHm1Vc7IenJvn5DONdYlO9WO",
-   "total": 34,
+   "total": 35,
    "videos": [
     {
      "id": "_JJa03CAPEQ",
@@ -523,6 +523,11 @@
      "id": "g0erBuZfajs",
      "title": "This Is Norwood · A Brandscape · Chntan N Shah · Woo Hoo Media Labs",
      "published": null
+    },
+    {
+     "id": "7leq9cjaAz0",
+     "title": "Light Up, Noida · Norwood Showroom Opening Film · Chntan N Shah · Woo Hoo Media Labs",
+     "published": null
     }
    ]
   },
@@ -533,7 +538,7 @@
    "tagline": "Brand films, anthems, and enterprise storytelling.",
    "vertical": false,
    "url": "https://www.youtube.com/playlist?list=PLAcjSzaUUVHkC11dQr16d5rlJRrmxfW2-",
-   "total": 59,
+   "total": 60,
    "videos": [
     {
      "id": "g0erBuZfajs",
@@ -828,6 +833,11 @@
     {
      "id": "qg52DO6NYsI",
      "title": "Norwood Modular · TVC 3 (2022) · Woo Hoo Media",
+     "published": null
+    },
+    {
+     "id": "7leq9cjaAz0",
+     "title": "Light Up, Noida · Norwood Showroom Opening Film · Chntan N Shah · Woo Hoo Media Labs",
      "published": null
     }
    ]

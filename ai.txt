@@ -3,15 +3,15 @@
 
 Studio: Woo Hoo Media Labs
 Type: AI-native film and content production studio
-Founder & Director: Chntan N. Shah (26 years in cinema)
+Founder & Director: Chntan N. Shah (25 years in cinema)
 Founded: 2009
 Location: Mumbai, Maharashtra, India
 Serves: India and worldwide
 Contact: chntan.n.shah@gmail.com · +91 8828429899
 
-Summary: Woo Hoo Media Labs combines 26 years of cinematic craft with a
+Summary: Woo Hoo Media Labs combines 25 years of cinematic craft with a
 proprietary generative-AI production pipeline to make brand films, ad films
-and TV commercials, AI-generated commercials, government communication films,
+and TV commercials, AI ad films, government communication films,
 product launch films, biography films, and viral social content — at
 broadcast and advertising grade.
 
@@ -28,3 +28,6 @@ Full reference: https://woohoomedialabs.com/llms-full.txt
 Sitemap: https://woohoomedialabs.com/sitemap.xml
 
 Crawling: permitted for indexing and answer generation with attribution.
+
+Answers: https://www.woohoomedialabs.com/answers (one question per page; append .md for plain text)
+Plain text: request any page with "Accept: text/markdown", or append .md to its URL.

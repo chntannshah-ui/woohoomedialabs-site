@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:15:37.292776+00:00",
+ "updated": "2026-12-12T09:40:38.313122+00:00",
  "playlists": [
   {
    "id": "PLaZUfbxrw8y8",
@@ -8,8 +8,13 @@
    "tagline": "Judged, juried, and won.",
    "vertical": false,
    "url": "https://www.youtube.com/playlist?list=PLaZUfbxrw8y8",
-   "total": 2,
+   "total": 3,
    "videos": [
+    {
+     "id": "L9Lkz9VUSyM",
+     "title": "Bruno Knows · Official Selection, HAIFF 2026 · AI Ad Film · Chntan N Shah",
+     "published": null
+    },
     {
      "id": "ZL2cB8E5XFE",
      "title": "Teesra Raasta · UP Tourism · 1st Prize, Future Frames AI Film Hackathon 2026",

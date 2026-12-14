@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:47:48.973251+00:00",
+ "updated": "2026-12-14T14:18:52.355778+00:00",
  "playlists": [
   {
    "id": "PLaZUfbxrw8y8",
@@ -34,8 +34,13 @@
    "tagline": "Where craft meets generative intelligence.",
    "vertical": false,
    "url": "https://www.youtube.com/playlist?list=PLAcjSzaUUVHkV3bR_j_R6dRuiUQp7I1DS",
-   "total": 29,
+   "total": 30,
    "videos": [
+    {
+     "id": "E5kGUJ8hc_o",
+     "title": "PANTONE × SATTVA · Colour Comes Home · Launch Film by Chntan N Shah · Woo Hoo Media Labs",
+     "published": null
+    },
     {
      "id": "1UO36MDd4AI",
      "title": "Dikha Kya? · Diwali Ad Film 2026 for Norwood · Chntan N Shah · Woo Hoo Media Labs",
@@ -543,7 +548,7 @@
    "tagline": "Brand films, anthems, and enterprise storytelling.",
    "vertical": false,
    "url": "https://www.youtube.com/playlist?list=PLAcjSzaUUVHkC11dQr16d5rlJRrmxfW2-",
-   "total": 60,
+   "total": 61,
    "videos": [
     {
      "id": "g0erBuZfajs",
@@ -843,6 +848,11 @@
     {
      "id": "7leq9cjaAz0",
      "title": "Light Up, Noida · Norwood Showroom Opening Film · Chntan N Shah · Woo Hoo Media Labs",
+     "published": null
+    },
+    {
+     "id": "E5kGUJ8hc_o",
+     "title": "PANTONE × SATTVA · Colour Comes Home · Launch Film by Chntan N Shah · Woo Hoo Media Labs",
      "published": null
     }
    ]

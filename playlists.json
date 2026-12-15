@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:18:52.355778+00:00",
+ "updated": "2026-12-15T14:00:23.781223+00:00",
  "playlists": [
   {
    "id": "PLaZUfbxrw8y8",
@@ -34,11 +34,16 @@
    "tagline": "Where craft meets generative intelligence.",
    "vertical": false,
    "url": "https://www.youtube.com/playlist?list=PLAcjSzaUUVHkV3bR_j_R6dRuiUQp7I1DS",
-   "total": 30,
+   "total": 31,
    "videos": [
     {
      "id": "E5kGUJ8hc_o",
      "title": "PANTONE × SATTVA · Colour Comes Home · Launch Film by Chntan N Shah · Woo Hoo Media Labs",
+     "published": null
+    },
+    {
+     "id": "LrF_Dt26zTw",
+     "title": "Crystal Oak · Open Your World · Whisky Brand Film · Chntan N Shah · Woo Hoo Media Labs",
      "published": null
     },
     {

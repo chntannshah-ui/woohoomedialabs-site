@@ -48,6 +48,7 @@ Plain-text versions: append .md to any page URL (for example https://www.woohoom
 ## Work
 
 - [Film library, 125 films](https://www.woohoomedialabs.com/work/index.md): every film with its own page.
+- [Crystal Oak · Open Your World · whisky launch brand film](https://www.woohoomedialabs.com/work/crystal-oak-open-your-world-whisky-brand-film-chntan-n-shah-woo-hoo-media-labs.md)
 - [AI Showreel 2026 · Authored Intelligence](https://www.woohoomedialabs.com/work/ai-showreel-2026-authored-intelligence-chntan-n-shah-woo-hoo-media-labs.md)
 - [Teesra Raasta, 1st prize](https://www.woohoomedialabs.com/work/teesra-raasta-up-tourism-1st-prize-future-frames-ai-film-hackathon-2026.md)
 - [Din Ke Taare, 2nd prize](https://www.woohoomedialabs.com/work/din-ke-taare-adg-school-2nd-prize-future-frames-ai-film-hackathon-2026-c.md)

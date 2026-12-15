@@ -82,6 +82,7 @@ A 78-second AI-generated wedding film with a time-freeze narrative. Selected for
 
 ## Latest Work (November–December 2026)
 
+- Crystal Oak — Open Your World (launch brand film for Crystal Oak whisky, Great Galleon Ventures, with Collateral - The Storytellers). https://www.woohoomedialabs.com/work/crystal-oak-open-your-world-whisky-brand-film-chntan-n-shah-woo-hoo-media-labs
 - This Is Norwood — A Brandscape (Norwood Modular range film, 3:13). https://www.woohoomedialabs.com/work/this-is-norwood-a-brandscape-chntan-n-shah-woo-hoo-media-labs
 - Light Up, Noida — Norwood Modular Noida showroom opening film, made for the entrance screen, with an original score. https://www.woohoomedialabs.com/work/light-up-noida-norwood-showroom-opening-film-chntan-n-shah-woo-hoo-media
 - STATUS by PM Cona — Seven Worlds, One Arrival (Crysta glass switch plates launch film). https://www.woohoomedialabs.com/work/status-by-pm-cona-seven-worlds-one-arrival-chntan-n-shah-woo-hoo-media-l

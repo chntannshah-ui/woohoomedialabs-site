@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:12:53.186937+00:00",
+ "updated": "2026-12-23T06:08:35.111750+00:00",
  "playlists": [
   {
    "id": "PLaZUfbxrw8y8",
@@ -189,6 +189,27 @@
     {
      "id": "MAjVjixh2zY",
      "title": "REPLY ALL — The Email That Ended A Man · Office Comedy Short",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": "PLMglkoldq0Rk",
+   "name": "Animation",
+   "icon": "🎬",
+   "tagline": "Animated shorts: cartoon slapstick, painted epics and everything in between.",
+   "vertical": false,
+   "url": "https://www.youtube.com/playlist?list=PLMglkoldq0Rk",
+   "total": 2,
+   "videos": [
+    {
+     "id": "R6loITK_kMI",
+     "title": "RUN, YELLOW · An animated short by Chntan N. Shah",
+     "published": null
+    },
+    {
+     "id": "47heOqYGFp8",
+     "title": "OFF COLOUR · An animated cartoon short by Chntan N. Shah",
      "published": null
     }
    ]

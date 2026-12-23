@@ -1,6 +1,30 @@
 {
- "lastmod": "2026-12-11",
+ "lastmod": "2026-12-23",
  "films": [
+  {
+   "id": "R6loITK_kMI",
+   "title": "RUN, YELLOW | An animated short by Chntan N. Shah",
+   "category": "Animation",
+   "date": "2026-12-23T07:00:00+05:30",
+   "len": 69,
+   "short_title": "RUN, YELLOW — An Animated Short",
+   "slug": "run-yellow-animated-short-chntan-n-shah",
+   "title_c": "RUN, YELLOW · An animated short by Chntan N. Shah",
+   "short": "RUN, YELLOW — An Animated Short",
+   "desc": "RUN, YELLOW — An Animated Short — an animated short film produced by Woo Hoo Media Labs, the AI-native film and content production studio in Mumbai founded by Chntan N. Shah. Twenty-five years of cinematic craft. Authored Intelligence: every frame a human decision, executed by the machine."
+  },
+  {
+   "id": "47heOqYGFp8",
+   "title": "OFF COLOUR | An animated cartoon short by Chntan N. Shah",
+   "category": "Animation",
+   "date": "2026-12-23T07:00:00+05:30",
+   "len": 90,
+   "short_title": "OFF COLOUR — An Animated Cartoon Short",
+   "slug": "off-colour-animated-cartoon-short-chntan-n-shah",
+   "title_c": "OFF COLOUR · An animated cartoon short by Chntan N. Shah",
+   "short": "OFF COLOUR — An Animated Cartoon Short",
+   "desc": "OFF COLOUR — An Animated Cartoon Short — an animated short film produced by Woo Hoo Media Labs, the AI-native film and content production studio in Mumbai founded by Chntan N. Shah. Twenty-five years of cinematic craft. Authored Intelligence: every frame a human decision, executed by the machine."
+  },
   {
    "id": "RFGPmyRvmFw",
    "title": "Dikha Kya? | Diwali Film Teaser 2026 | Norwood Modular × Chntan N Shah",
@@ -136,6 +160,18 @@
    "title_c": "Norwood Diwali Film 2019 · Woo Hoo Media",
    "short": "Norwood Diwali Film 2019",
    "desc": "Norwood Diwali Film 2019 — a signature film from the studio reel produced by Woo Hoo Media Labs, the AI-native film and content production studio in Mumbai founded by Chntan N. Shah. Twenty-five years of cinematic craft. Authored Intelligence: every frame a human decision, executed by the machine."
+  },
+  {
+   "id": "E5kGUJ8hc_o",
+   "title": "PANTONE × SATTVA · Colour Comes Home · Launch Film by Chntan N Shah · Woo Hoo Media Labs",
+   "category": "AI Films",
+   "date": "2026-12-14T10:00:00+05:30",
+   "len": 96,
+   "short_title": "PANTONE × SATTVA — Colour Comes Home",
+   "slug": "pantone-x-sattva-colour-comes-home-launch-film-chntan-n-shah",
+   "title_c": "PANTONE × SATTVA · Colour Comes Home · Launch Film by Chntan N Shah · Woo Hoo Media Labs",
+   "short": "PANTONE × SATTVA — Colour Comes Home",
+   "desc": "PANTONE × SATTVA — Colour Comes Home — an AI-native film produced by Woo Hoo Media Labs, the AI-native film and content production studio in Mumbai founded by Chntan N. Shah. Twenty-five years of cinematic craft. Authored Intelligence: every frame a human decision, executed by the machine."
   },
   {
    "id": "LrF_Dt26zTw",

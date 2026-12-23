@@ -23,6 +23,7 @@ TAIL = ("Twenty-five years of cinematic craft. Authored Intelligence: "
 CATS = [  # display order on /work + description phrase
     ("Signature Films",         "a signature film from the studio reel"),
     ("AI Films",                "an AI-native film"),
+    ("Animation",               "an animated short film"),
     ("Explainer Lab",           "an Explainer Lab episode"),
     ("Product Films",           "a product launch &amp; demo film"),
     ("Corporate Communication", "a corporate &amp; brand communication film"),
@@ -201,6 +202,8 @@ for f in ordered:
     </video:video>
   </url>
 """
-Path("sitemap.xml").write_text(head + urls + "</urlset>\n")
+_rest = sm[sm.find("<loc>https://www.woohoomedialabs.com/work</loc>"):]
+tail = "".join(re.findall(r"  <url>\s*<loc>(?!https://www\.woohoomedialabs\.com/work)[^<]*</loc>.*?</url>\n", _rest, re.S))
+Path("sitemap.xml").write_text(head + urls + tail + "</urlset>\n")
 Path("work_manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
 print(f"✓ {n} film pages, work/index.html, sitemap.xml ({n+2} URLs)")

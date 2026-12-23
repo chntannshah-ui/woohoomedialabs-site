@@ -1,4 +1,4 @@
-# Woo Hoo Media Labs — Film Library (126 films)
+# Woo Hoo Media Labs — Film Library (129 films)
 
 Every film directed by Chntan N. Shah, Woo Hoo Media Labs, Mumbai. Append .md to any film URL for its plain-text page.
 
@@ -17,8 +17,9 @@ Every film directed by Chntan N. Shah, Woo Hoo Media Labs, Mumbai. Append .md to
 - [Shri Mahesh Chandra Shah](https://www.woohoomedialabs.com/work/shri-mahesh-chandra-shah-75th-birthday-biography-tribute-film-a-family-s) — 290s, 2026-05-08
 - [Norwood Diwali Film 2019](https://www.woohoomedialabs.com/work/norwood-diwali-film-2019) — 78s, 2024-07-29
 
-## AI Films (31)
+## AI Films (32)
 
+- [PANTONE × SATTVA — Colour Comes Home](https://www.woohoomedialabs.com/work/pantone-x-sattva-colour-comes-home-launch-film-chntan-n-shah) — 96s, 2026-12-14
 - [Crystal Oak — Open Your World](https://www.woohoomedialabs.com/work/crystal-oak-open-your-world-whisky-brand-film-chntan-n-shah-woo-hoo-media-labs) — 40s, 2026-12-15
 - [Rakshakon Ki Raksha Kaun Kare? — Speed 4 Defence Bhoomipujan Film (Hindi)](https://www.woohoomedialabs.com/work/rakshakon-ki-raksha-kaun-kare-speed-4-defence-bhoomipujan-film-hindi) — 169s, 2026-11-25
 - [REPLY ALL — The Email That Ended A Man](https://www.woohoomedialabs.com/work/reply-all-the-email-that-ended-a-man-office-comedy-short-woo-hoo-media-l) — 25s, 2026-08-07
@@ -50,6 +51,11 @@ Every film directed by Chntan N. Shah, Woo Hoo Media Labs, Mumbai. Append .md to
 - [The Switch Just Became a Storyteller](https://www.woohoomedialabs.com/work/the-switch-just-became-a-storyteller-norwood-modular-ai-tvc-20-sec) — 20s, 2026-05-08
 - [Speed4 Defence](https://www.woohoomedialabs.com/work/speed4-defence-assam-s-first-defence-manufacturing-hub-ai-powered-cinema) — 48s, 2026-04-26
 - [Samay Raina is BACK](https://www.woohoomedialabs.com/work/samay-raina-is-back-india-s-got-latent-2-anime-edit) — 23s, 2026-06-20
+
+## Animation (2)
+
+- [RUN, YELLOW — An Animated Short](https://www.woohoomedialabs.com/work/run-yellow-animated-short-chntan-n-shah) — 69s, 2026-12-23
+- [OFF COLOUR — An Animated Cartoon Short](https://www.woohoomedialabs.com/work/off-colour-animated-cartoon-short-chntan-n-shah) — 90s, 2026-12-23
 
 ## Product Films (24)
 
